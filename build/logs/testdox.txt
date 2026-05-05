@@ -1,0 +1,23 @@
+Auth (App\Auth)
+ [x] Login valid
+ [x] Login invalid password
+ [x] Login email not found
+
+Borrowing (App\Borrowing)
+ [x] Store borrowing valid
+ [x] Store borrowing out of stock
+
+Example Database
+ [x] Model find all
+ [x] Soft delete leaves row
+
+Example Session
+ [x] Session simple
+
+Health
+ [x] Is defined app path
+ [x] Base url has been set
+
+Return (App\Return)
+ [x] Return book with fine
+

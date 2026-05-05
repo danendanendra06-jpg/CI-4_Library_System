@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\xampp\htdocs\projek\phpunit.xml.dist" tests="11" assertions="30" errors="0" failures="0" skipped="0" time="4.160096">
+    <testsuite name="App" tests="11" assertions="30" errors="0" failures="0" skipped="0" time="4.160096">
+      <testsuite name="ExampleDatabaseTest" file="C:\xampp\htdocs\projek\tests\database\ExampleDatabaseTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="2.347657">
+        <testcase name="testModelFindAll" file="C:\xampp\htdocs\projek\tests\database\ExampleDatabaseTest.php" line="17" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="1" time="2.133962"/>
+        <testcase name="testSoftDeleteLeavesRow" file="C:\xampp\htdocs\projek\tests\database\ExampleDatabaseTest.php" line="28" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="2" time="0.213695"/>
+      </testsuite>
+      <testsuite name="ExampleSessionTest" file="C:\xampp\htdocs\projek\tests\session\ExampleSessionTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.070168">
+        <testcase name="testSessionSimple" file="C:\xampp\htdocs\projek\tests\session\ExampleSessionTest.php" line="10" class="ExampleSessionTest" classname="ExampleSessionTest" assertions="1" time="0.070168"/>
+      </testsuite>
+      <testsuite name="App\AuthTest" file="C:\xampp\htdocs\projek\tests\unit\AuthTest.php" tests="3" assertions="14" errors="0" failures="0" skipped="0" time="1.396641">
+        <testcase name="testLoginValid" file="C:\xampp\htdocs\projek\tests\unit\AuthTest.php" line="35" class="App\AuthTest" classname="App.AuthTest" assertions="6" time="1.026073"/>
+        <testcase name="testLoginInvalidPassword" file="C:\xampp\htdocs\projek\tests\unit\AuthTest.php" line="54" class="App\AuthTest" classname="App.AuthTest" assertions="4" time="0.245804"/>
+        <testcase name="testLoginEmailNotFound" file="C:\xampp\htdocs\projek\tests\unit\AuthTest.php" line="71" class="App\AuthTest" classname="App.AuthTest" assertions="4" time="0.124764"/>
+      </testsuite>
+      <testsuite name="App\BorrowingTest" file="C:\xampp\htdocs\projek\tests\unit\BorrowingTest.php" tests="2" assertions="6" errors="0" failures="0" skipped="0" time="0.315640">
+        <testcase name="testStoreBorrowingValid" file="C:\xampp\htdocs\projek\tests\unit\BorrowingTest.php" line="60" class="App\BorrowingTest" classname="App.BorrowingTest" assertions="4" time="0.295139"/>
+        <testcase name="testStoreBorrowingOutOfStock" file="C:\xampp\htdocs\projek\tests\unit\BorrowingTest.php" line="93" class="App\BorrowingTest" classname="App.BorrowingTest" assertions="2" time="0.020501"/>
+      </testsuite>
+      <testsuite name="HealthTest" file="C:\xampp\htdocs\projek\tests\unit\HealthTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.006812">
+        <testcase name="testIsDefinedAppPath" file="C:\xampp\htdocs\projek\tests\unit\HealthTest.php" line="12" class="HealthTest" classname="HealthTest" assertions="1" time="0.002988"/>
+        <testcase name="testBaseUrlHasBeenSet" file="C:\xampp\htdocs\projek\tests\unit\HealthTest.php" line="17" class="HealthTest" classname="HealthTest" assertions="2" time="0.003823"/>
+      </testsuite>
+      <testsuite name="App\ReturnTest" file="C:\xampp\htdocs\projek\tests\unit\ReturnTest.php" tests="1" assertions="3" errors="0" failures="0" skipped="0" time="0.023179">
+        <testcase name="testReturnBookWithFine" file="C:\xampp\htdocs\projek\tests\unit\ReturnTest.php" line="22" class="App\ReturnTest" classname="App.ReturnTest" assertions="3" time="0.023179"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>
